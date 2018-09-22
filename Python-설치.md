@@ -1,4 +1,5 @@
-#python 설치
+# python 설치
+
 사용 중인 컴퓨터 윈도우 운영체제가 32비트인지 64비트인지 확인하려면  
 https://support.microsoft.com/en-au/kb/827218 에서 확인하세요.  
 윈도우 용 파이썬은 https://www.python.org/downloads/windows/ 웹 사이트에서 다운로드 할 수 있습니다.  
