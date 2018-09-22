@@ -8,6 +8,6 @@ Welcome to the privateSchoolCMS wiki!
 
 
 1. Python설치 
-2. 서버에 들어가는법
+2. Program 실행
 3. 프로그램 사용법 
 
