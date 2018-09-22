@@ -1,5 +1,3 @@
-Welcome to the privateSchoolCMS wiki!
-
 # User Guide 
 
 이 문서는 프로그램을 쉽게 사용하기 위하여 사용자입장에서 작성되어졌으며
