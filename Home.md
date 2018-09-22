@@ -9,5 +9,5 @@ Welcome to the privateSchoolCMS wiki!
 
 1. Python설치 
 2. Program 실행
-3. 프로그램 사용법 
-
+3. 학생정보관리 
+4. 매출관리 
