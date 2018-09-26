@@ -9,4 +9,6 @@
 * [ID 생성](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.-Id-%EC%83%9D%EC%84%B1)
    * [Admin 계정](https://github.com/dxdiag20/privateSchoolCMS/wiki/Admin-%EA%B3%84%EC%A0%95)
 * [회원 등록] 
+   * [출결 관리]
 * [수업 등록]
+* [매출 관리]
