@@ -11,5 +11,6 @@ privateSchoolCMS Wiki
    * [3-3 수업등록법](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.1-%EC%88%98%EC%97%85%EB%93%B1%EB%A1%9D%EB%B2%95)
    * [3-4 학생등록법](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.2-%ED%95%99%EC%83%9D%EB%93%B1%EB%A1%9D%EB%B2%95)
    * [3-5 차트작성법](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.3-%EC%B0%A8%ED%8A%B8%EC%9E%91%EC%84%B1%EB%B2%95)
-   * [3-6 매출관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.4-%EB%A7%A4%EC%B6%9C%EA%B4%80%EB%A6%AC)
+   * [3-6 출석관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.5-%EC%B6%9C%EC%84%9D%EA%B4%80%EB%A6%AC)
+   * [3-7 매출관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.4-%EB%A7%A4%EC%B6%9C%EA%B4%80%EB%A6%AC)
 * [4. 프로그램 주의사항](https://github.com/dxdiag20/privateSchoolCMS/wiki/4.-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD)
