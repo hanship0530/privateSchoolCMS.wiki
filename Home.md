@@ -5,6 +5,5 @@ Welcome to the privateSchoolCMS wiki!
 
 프로그램을 처음 사용하고자 하는 사용자께서는 이 문서를 꼭 정독 해주시길 바랍니다.
 
-사용에 문제가 있으시면 - 이메일 - 으로 연락바랍니다.
+사용에 문제나 문의가 있으시면 **dxdiag20@outlook.com** 으로 연락바랍니다.  
 
-서버종료 ctrl C
