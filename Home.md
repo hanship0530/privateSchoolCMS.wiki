@@ -6,5 +6,5 @@ Welcome to the privateSchoolCMS wiki!
 프로그램을 처음 사용하고자 하는 사용자께서는 이 문서를 꼭 순서대로 정독 해주시길 바랍니다.
 ```
 
-사용에 문제나 문의가 있으시면 *[이슈](https://github.com/dxdiag20/privateSchoolCMS/issues)*에 남겨주시기 바랍니다.  
+사용에 문제나 문의가 있으시면 [이슈](https://github.com/dxdiag20/privateSchoolCMS/issues)에 적어주시길 바랍니다. 
 
