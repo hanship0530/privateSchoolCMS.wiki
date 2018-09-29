@@ -1,1 +1,1 @@
-**privateSchoolCMS**
+**공개개발자SW대회 제12회 privateSchoolCMS**
