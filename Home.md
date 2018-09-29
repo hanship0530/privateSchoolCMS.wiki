@@ -6,7 +6,7 @@ Welcome to the privateSchoolCMS wiki!
 프로그램을 처음 사용하고자 하는 사용자께서는 이 문서를 꼭 순서대로 정독 해주시길 바랍니다.
 ```
 
-사용에 문제나 문의가 있으시면 [이슈](https://github.com/dxdiag20/privateSchoolCMS/issues)에 적어주시길 바랍니다.  
+  
 
 ## 목차 
 
@@ -24,3 +24,5 @@ Welcome to the privateSchoolCMS wiki!
    * [3-7 매출관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.7-%EB%A7%A4%EC%B6%9C%EA%B4%80%EB%A6%AC)
 * [4. 프로그램 주의사항](https://github.com/dxdiag20/privateSchoolCMS/wiki/4.-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EA%B0%80%EC%9D%B4%EB%93%9C)
 
+
+**사용에 문제나 문의가 있으시면 [이슈](https://github.com/dxdiag20/privateSchoolCMS/issues)에 적어주시길 바랍니다.**
