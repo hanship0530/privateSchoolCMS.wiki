@@ -22,7 +22,7 @@ Welcome to the privateSchoolCMS wiki!
    * [3-5 차트작성법](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.5-%EC%B0%A8%ED%8A%B8%EC%9E%91%EC%84%B1%EB%B2%95)
    * [3-6 출석관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.6-%EC%B6%9C%EC%84%9D%EA%B4%80%EB%A6%AC)
    * [3-7 매출관리](https://github.com/dxdiag20/privateSchoolCMS/wiki/3.7-%EB%A7%A4%EC%B6%9C%EA%B4%80%EB%A6%AC)
-* [4. 프로그램 주의사항](https://github.com/dxdiag20/privateSchoolCMS/wiki/4.-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EA%B0%80%EC%9D%B4%EB%93%9C)
+* [4. 오류 해결가이드](https://github.com/dxdiag20/privateSchoolCMS/wiki/4.-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
 **사용에 문제나 문의가 있으시면 [이슈](https://github.com/dxdiag20/privateSchoolCMS/issues)에 적어주시길 바랍니다.**
